@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1117; color: #eee; }
+main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+h1 { margin: 0 0 4px; }
+.app-grid { display: grid; grid-template-columns: 1fr 360px; gap: 16px; align-items: start; }
+.panel { background: #1a1d27; border: 1px solid #2a2e3d; border-radius: 10px; padding: 12px; }
+button { background: #3b82f6; color: #fff; border: none; border-radius: 6px; padding: 8px 12px; cursor: pointer; margin: 4px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+input, textarea { width: 100%; background: #0f1117; color: #eee; border: 1px solid #2a2e3d; border-radius: 6px; padding: 8px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.small { font-size: 12px; color: #9aa; }
+.history { max-height: 120px; overflow: auto; font-family: monospace; }
